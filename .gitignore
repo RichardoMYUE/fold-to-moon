@@ -1,0 +1,7 @@
+.douyin-interact-bridge-cli/
+# 抖音小站的官方文件，用 node setup.mjs 补齐
+douyin-interact-bridge-sdk.js
+safe-layout.js
+pointer-coordinates.js
+cloud-progress.js
+.dy/
